@@ -1,4 +1,4 @@
-export const questionKeywords: Record<string, string[]> = {
+export const questionKeywords: Record<string, string[][]> = {
   "product-designer": [
     // Q1: Redesigned product
     ["problem", "research", "user", "solution", "feedback", "design", "testing"],
